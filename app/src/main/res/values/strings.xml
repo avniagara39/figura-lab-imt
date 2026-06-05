@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FIGURA LAB</string>
+    <string name="disclaimer">Результаты являются ориентировочными и не заменяют консультацию специалиста.</string>
+
+    <!-- Навигация -->
+    <string name="nav_bmi">ИМТ</string>
+    <string name="nav_calories">Калории</string>
+
+    <!-- Общие поля -->
+    <string name="gender">Пол</string>
+    <string name="gender_male">Мужчина</string>
+    <string name="gender_female">Женщина</string>
+    <string name="age">Возраст</string>
+    <string name="age_hint">лет</string>
+    <string name="height">Рост</string>
+    <string name="height_hint">см</string>
+    <string name="weight">Вес</string>
+    <string name="weight_hint">кг</string>
+
+    <!-- ИМТ -->
+    <string name="bmi_title">Калькулятор ИМТ</string>
+    <string name="bmi_calculate">Рассчитать ИМТ</string>
+    <string name="bmi_result_title">Индекс массы тела</string>
+    <string name="bmi_category_title">Категория веса</string>
+
+    <!-- Категории ИМТ -->
+    <string name="bmi_underweight">Недостаточная масса тела</string>
+    <string name="bmi_normal">Нормальная масса тела</string>
+    <string name="bmi_overweight">Избыточная масса тела</string>
+    <string name="bmi_obese_1">Ожирение I степени</string>
+    <string name="bmi_obese_2">Ожирение II степени</string>
+    <string name="bmi_obese_3">Ожирение III степени</string>
+
+    <!-- Калории -->
+    <string name="calories_title">Калькулятор калорий</string>
+    <string name="activity_level">Уровень активности</string>
+    <string name="calories_calculate">Рассчитать калории</string>
+    <string name="result_bmr">Базовый обмен веществ (BMR)</string>
+    <string name="result_maintenance">Поддержание веса</string>
+    <string name="result_loss_15">Снижение веса на 15%</string>
+    <string name="result_loss_20">Снижение веса на 20%</string>
+    <string name="result_gain_10">Набор массы на 10%</string>
+    <string name="kcal_unit">ккал/день</string>
+
+    <!-- Активность -->
+    <string name="activity_sedentary">Сидячий образ жизни</string>
+    <string name="activity_light">Лёгкая активность</string>
+    <string name="activity_moderate">Умеренная активность</string>
+    <string name="activity_high">Высокая активность</string>
+    <string name="activity_very_high">Очень высокая активность</string>
+
+    <!-- Ошибки валидации -->
+    <string name="error_required">Заполните это поле</string>
+    <string name="error_age_range">Возраст: от 1 до 120 лет</string>
+    <string name="error_height_range">Рост: от 50 до 250 см</string>
+    <string name="error_weight_range">Вес: от 20 до 300 кг</string>
+    <string name="error_invalid_number">Введите корректное число</string>
+</resources>
